@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>FreelancerKitPH — Buong Sistema ng Solo Freelancer: Pipeline, Clients, Invoices, Tax (₱149)</title>
+<link rel="manifest" href="manifest.json">
 <meta name="description" content="Excel/Google Sheets tracker para sa sari-sari store at online reseller: automatic stock, REORDER alerts, utang listahan (may KULIKAHIN NA alert), at profit dashboard. One-time ₱149 lang — hindi subscription.">
 <meta property="og:title" content="FreelancerKitPH — Solo Freelancer OS">
 <meta property="og:description" content="Free PH freelancer operating system: pipeline tracker, client directory, rate sheet, invoice log, tax estimator. ₱149 full version.">
@@ -151,5 +152,11 @@
 </div>
 
 <script src="app.js"></script>
+
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./sw.js').catch(() => {});
+}
+</script>
 </body>
 </html>
