@@ -1,6 +1,6 @@
 /* NegosyoSheet — unlock gate. OWNER: set codes + real full-file URL (see PAYMENTS.md). */
 'use strict';
-const PRO_CODES = ['FREEKIT-149', 'FK-DEMO'];
+const PRO_CODES = ['FKP-PRO-149-7623-921E', 'FKP-PRO-149-DEMO-7F47-218A'];
 const FULL_URL = './full/FreelancerKitPH.xlsx'; // set to release URL or keep path (see PAYMENTS.md)
 const LS_KEY = 'ns_pro';
 
