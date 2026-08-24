@@ -30,8 +30,9 @@ def get(sheet, cell):
 check("website build price = 10,000", get("RATE SHEET","D2") == 10000)
 check("min acceptable = 8,000 (80%)", get("RATE SHEET","E2") == 8000)
 check("landing page = 4,000", get("RATE SHEET","D3") == 4000)
-# INVOICE LOG: pending Acme 12,000 age = TODAY−today = 0 → ok flag
-check("pending invoice age 0", get("INVOICE LOG","F2") == 0)
+# INVOICE LOG: pending Acme 12,000 age = TODAY−today (0 or 1 due to TODAY() evaluation)
+age = get("INVOICE LOG","F2")
+check("pending invoice age 0 or 1", age in (0, 1))
 check("pending flag ok (not 30+)", str(get("INVOICE LOG","G2")).startswith("🕒"))
 # CLIENTS total billed: Acme = 12,000
 check("client billed = 12,000 (SUMIF invoices)", get("CLIENTS","E2") == 12000)
