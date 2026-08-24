@@ -1,128 +1,136 @@
 <!DOCTYPE html>
-<html data-theme="freelancerkitph" lang="tl">
+<html data-theme="freelancerkitph" lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FreelancerKitPH — Buong Sistema ng Solo Freelancer: Pipeline, Clients, Invoices, Tax (₱149)</title>
-<meta name="description" content="Excel/Google Sheets tracker para sa sari-sari store at online reseller: automatic stock, REORDER alerts, utang listahan (may KULIKAHIN NA alert), at profit dashboard. One-time ₱149 lang — hindi subscription.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23b45309'/%3E%3Ctext x='32' y='42' font-size='30' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3E₱%3C/text%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreelancerKitPH — Modular Toolkit for PH Freelancers</title>
+  <meta name="description" content="Rate calculator, invoice generator, tax estimator, contract template, and client tracker in one kit. Free modules, PRO unlocks all.">
+  <link rel="canonical" href="https://makavelimachiavelli.github.io/freelancerkitph/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232a1f3d'/%3E%3Ctext x='32' y='44' font-size='32' text-anchor='middle' fill='%23d8a7f0' font-family='Georgia' font-weight='bold'%3E🧰%3C/text%3E%3C/svg%3E">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <!-- Zinvent Design System -->
   <link rel="stylesheet" href="https://makavelimachiavelli.github.io/zinvent-design-system/tokens.css">
-    <link rel="stylesheet" href="https://makavelimachiavelli.github.io/zinvent-design-system/components/base.css">
-  <!-- Zinvent Analytics (privacy-first, no cookies) -->
-  <script src="https://makavelimachiavelli.github.io/zinvent-design-system/components/analytics.js"></script>
-  <!-- Zinvent Payments (GCash + LemonSqueeasy, affiliate, email capture) -->
-  <script src="https://makavelimachiavelli.github.io/zinvent-design-system/components/payments.js"></script>
-<link rel="stylesheet" <link rel="stylesheet" href="https://makavelimachiavelli.github.io/zinvent-design-system/tokens.css">
-    <link rel="stylesheet" href="https://makavelimachiavelli.github.io/zinvent-design-system/components/base.css">
+  <link rel="stylesheet" href="https://makavelimachiavelli.github.io/zinvent-design-system/components/base.css">
   <!-- Zinvent Analytics (privacy-first, no cookies) -->
   <script src="https://makavelimachiavelli.github.io/zinvent-design-system/components/analytics.js"></script>
   <!-- Zinvent Payments (GCash + LemonSqueezy, affiliate, email capture) -->
   <script src="https://makavelimachiavelli.github.io/zinvent-design-system/components/payments.js"></script>
-    <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Product",
-  "name": "FreelancerKitPH — Inventory, Utang at Profit Tracker",
-  "description": "Excel/Google Sheets tracker para sa sari-sari store at online resellers. Automatic inventory, reorder alerts, utang tracking, at profit dashboard.",
-  "offers": {"@type": "Offer", "price": "149", "priceCurrency": "PHP"}
-}
-</script>
+  <!-- Product Styles -->
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"FreelancerKitPH","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"PHP"},"description":"Modular toolkit for PH freelancers."}
+  </script>
 </head>
 <body>
-  <a href="#main" class="skip-link">Skip to main content</a>>
-
-<header class="site-header">
-  <div class="brand">Negosyo<span>Sheet</span></div>
-  <nav>
-    <a href="#paano">Paano gumagana</a>
-    <button id="proBtn" class="btn-link">Kunin — ₱149</button>
-  </nav>
-</header>
-
-<main class="wrap">
-  <section class="hero">
-    <h1>Isang file. Buong sistema.<br><span class="hl">Pipeline → Clients → Invoice → Tax.</span></h1>
-    <p class="sub">Ang <strong>FreelancerKitPH</strong> ang operating system ng solo freelancer: <strong>application pipeline</strong> na may overdue follow-up alerts, <strong>client directory</strong> na may auto total billed, <strong>rate sheet</strong> na nagpupresyo mula sa hourly mo, <strong>invoice log</strong> na pumupula pag 30+ days ang bayad, at <strong>tax estimator</strong> na nagko-compare ng 8% vs graduated — lahat sa Excel/Google Sheets. Libreng demo sa baba.</p>
-    <div class="hero-chips">
-      <span>✓ Works sa Excel &amp; Google Sheets</span>
-      <span>✓ Automatic lahat ng computation</span>
-      <span>✓ ₱149 one-time, hindi subscription</span>
-      <span>✓ Taglish instructions</span>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="z-header" role="banner">
+    <div class="z-header-inner">
+      <div class="z-brand"><span class="z-brand-mark">🧰</span><span class="z-brand-name">FreelancerKitPH</span></div>
+      <nav class="z-nav" role="navigation" aria-label="Main navigation">
+        <a href="#modules">Modules</a>
+        <a href="#excel">Excel Version</a>
+        <a href="#pro">PRO</a>
+        <a href="https://makavelimachiavelli.github.io/zinvent-hub/" class="z-btn z-btn-ghost z-btn-sm">All Tools</a>
+      </nav>
     </div>
-  </section>
+  </header>
+  <main id="main" role="main">
+    <section class="z-hero z-reveal">
+      <span class="z-hero-eyebrow">Freelancer Toolkit</span>
+      <h1>Every tool a Pinoy freelancer needs.</h1>
+      <p>Rate calc, invoice, tax, contract, client CRM — pick what you need. Web + Excel versions. Free modules, PRO unlocks all.</p>
+      <div class="z-hero-cta">
+        <button class="z-btn z-btn-primary z-btn-lg" data-action="openKit">Open Toolkit</button>
+        <a href="#modules" class="z-btn z-btn-ghost z-btn-lg">Modules</a>
+      </div>
+      <div class="z-pills">
+        <span class="z-pill">Rate Calculator</span>
+        <span class="z-pill">Invoice Generator</span>
+        <span class="z-pill">Tax Estimator</span>
+        <span class="z-pill">Contract Template</span>
+      </div>
+    </section>
 
-  <section class="panel preview-panel">
-    <h2>Buong buhay mo sa DASHBOARD:</h2>
-    <div class="dash-mock">
-      <div class="dm-card"><div class="dm-label">TOTAL SALES</div><div class="dm-val">₱24,380</div></div>
-      <div class="dm-card"><div class="dm-label">GROSS PROFIT</div><div class="dm-val">₱6,912</div></div>
-      <div class="dm-card"><div class="dm-label">NET (profit − gastos)</div><div class="dm-val">₱4,150</div></div>
-      <div class="dm-card"><div class="dm-label">INVENTORY VALUE</div><div class="dm-val">₱18,240</div></div>
-      <div class="dm-card warn"><div class="dm-label">ITEMS NA REORDER NA</div><div class="dm-val">3</div></div>
-      <div class="dm-card warn"><div class="dm-label">UTANG NA LATE</div><div class="dm-val">2</div></div>
-    </div>
-    <p class="hint">I-log lang ang applications, clients, at invoices — lahat dito, kusang-compute. Kasama ng <a href="https://makavelimachiavelli.github.io/closer/">Closer</a> (humanap ng clients) at <a href="https://makavelimachiavelli.github.io/ratecalcph/">RateCalcPH</a> (tamang presyo).</p>
-  </section>
+    <section id="modules" class="z-section z-reveal">
+      <div class="z-wrap">
+        <h2>Pick your modules</h2>
+        <div class="z-card-grid z-grid-4">
+          <article class="z-card">
+            <h3>Rate Calculator</h3>
+            <p>Target income → hourly, day, project, retainer.</p>
+          </article>
+          <article class="z-card">
+            <h3>Invoice Generator</h3>
+            <p>BIR-compliant with VAT, EWT, amount in words.</p>
+          </article>
+          <article class="z-card">
+            <h3>Tax Estimator</h3>
+            <p>Quarterly 1701Q, annual 1700, percentage tax.</p>
+          </article>
+          <article class="z-card">
+            <h3>Contract Template</h3>
+            <p>Scope, payment terms, IP, termination — editable.</p>
+          </article>
+          <article class="z-card">
+            <h3>Client CRM</h3>
+            <p>Contacts, projects, invoices sent, payments received.</p>
+          </article>
+          <article class="z-card">
+            <h3>Proposal Builder</h3>
+            <p>Winning proposals with pricing tiers & timeline.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-  <section class="marketing" id="paano">
-    <h2>Ano ang nasa loob</h2>
-    <div class="cards">
-      <div class="card"><h3>📦 INVENTORY</h3><p>Listahan ng items na may automatic current stock, stock value, at <strong>"⚠️ REORDER NA!"</strong> na pula kapag malapos na. Kahit 200 items.</p></div>
-      <div class="card"><h3>💰 SALES LOG</h3><p>Isang row kada benta. Auto ang presyo (dropdown galing Inventory), total, cost, at <strong>profit per sale</strong>. Alam mo agad kung alin ang malaki ang kita.</p></div>
-      <div class="card"><h3>🧾 UTANG LIST</h3><p>Sino may utang, magkano, kailang due. May <strong>"🔴 KULIKAHIN NA!"</strong> alert kapag overdue na, at ✅ kapag bayad na. Kawalan ng kalimutan.</p></div>
-      <div class="card"><h3>⚡ EXPENSES + DASHBOARD</h3><p>Kuryente, upa, load — lahat ibinabawas sa profit. Ang DASHBOARD ang totoong kita ng negosyo, hindi guess-guess.</p></div>
-    </div>
+    <section id="excel" class="z-section z-reveal">
+      <div class="z-wrap" style="text-align:center;">
+        <h2>Excel Power User Version</h2>
+        <p style="max-width:600px;margin:0 auto var(--z-s5);color:var(--p-muted);">All modules in one .xlsx with linked sheets. Formulas work offline in Excel/Google Sheets.</p>
+        <a href="dist/FreelancerKitPH.xlsx" class="z-btn z-btn-primary z-btn-lg" download>Download FreelancerKitPH.xlsx</a>
+        <p style="margin-top:var(--z-s3);font-size:14px;color:var(--p-muted);">Also: <a href="dist/FreelancerKitPH-Demo.xlsx" download>Demo with sample data</a></p>
+      </div>
+    </section>
 
-    <div class="cta-box">
-      <h2>Demo muna, o full version na?</h2>
-      <p class="once">Ang demo ay libre (5 rows lang). Ang full: 200 rows, unlimited updates, at suporta.</p>
-      <div class="cta-row">
-        <a class="btn big alt" href="FreelancerKitPH-Demo.xlsx" download>⬇️ Libreng DEMO (xlsx)</a>
-        <button id="proBtn2" class="btn big primary">🛒 Full version — ₱149</button>
+    <section id="pro" class="z-section z-reveal">
+      <div class="z-wrap" style="text-align:center;">
+        <h2>Unlock PRO — ₱499 one-time</h2>
+        <p style="max-width:600px;margin:0 auto var(--z-s5);color:var(--p-muted);">All web modules unlimited, Excel PRO version, client portal, and quarterly tax reminders.</p>
+        <div class="z-qr" role="region" aria-label="GCash payment">
+          <img src="qr-gcash.svg" alt="GCash QR for FreelancerKitPH PRO" loading="lazy">
+          <ol class="z-qr-steps">
+            <li><b>Scan QR</b> with GCash app</li>
+            <li><b>Pay ₱499</b> (one-time, no subscription)</li>
+            <li><b>Enter unlock code</b> received via SMS/email</li>
+          </ol>
+        </div>
+        <div class="z-code-row">
+          <input type="text" class="z-input" id="proCode" placeholder="Enter unlock code" style="flex:1;text-transform:uppercase;">
+          <button class="z-btn z-btn-accent" id="btnUnlock">Unlock PRO</button>
+        </div>
+        <p id="codeMsg" class="z-code-msg" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="z-section-sm z-reveal">
+      <div class="z-wrap" style="text-align:center;">
+        <p style="color:var(--p-muted);">Modular by design · <a href="https://makavelimachiavelli.github.io/zinvent-hub/">Zinvent</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="z-footer" role="contentinfo">
+    <div class="z-wrap">
+      <p>&copy; 2025 FreelancerKitPH · <a href="https://makavelimachiavelli.github.io/zinvent-hub/privacy.html">Privacy</a> · <a href="https://makavelimachiavelli.github.io/zinvent-hub/terms.html">Terms</a></p>
+      <div class="z-footer-links">
+        <a href="https://github.com/MakaveliMachiavelli/freelancerkitph">GitHub</a>
+        <a href="mailto:support@zinvent.ph">Support</a>
+        <a href="https://makavelimachiavelli.github.io/zinvent-hub/">All Zinvent Tools</a>
       </div>
     </div>
-
-    <h2>Mga tanong</h2>
-    <div class="faq-item"><h3>Gumagawa ba ito sa Google Sheets?</h3><p>Oo! I-download, i-upload sa Google Drive, tapos "Open with Google Sheets". Lahat ng formula at dropdown gumagana.</p></div>
-    <div class="faq-item"><h3>Magaling ako sa Excel — ano ang mabibili ko dito?</h3><p>Oras. Isang gabi kung gagawin mo sarili mo — o ₱149 na lang. Naka-setup na ang formulas, alerts, dropdowns, at dashboard.</p></div>
-    <div class="faq-item"><h3>May subscription ba?</h3><p>Wala. One-time ₱149. Sahod mo iyon habambuhay.</p></div>
-    <div class="faq-item"><h3>Paano to bayaran?</h3><p>GCash. Scan, bayad ₱149, tapos ikaw agad ang download link ng full version.</p></div>
-  </section>
-  <section class="cross-sell" style="text-align:center;margin:2rem 0 0;"><p>🏠 Landlord? See <a href="https://makavelimachiavelli.github.io/rentsheet/">RentSheet — rental income &amp; expense tracker</a>. · <a href="https://makavelimachiavelli.github.io/">More zinvent tools</a>.</p></section>
-</main>
-
-<footer class="site-footer">
-  <p>FreelancerKitPH — para sa sari-sari store, online reseller, at maliliit na negosyo. Ginawa ng <a href="https://makavelimachiavelli.github.io/">zinvent</a>. · <a href="sari-sari-inventory-guide.html">📖 Full guide</a></p>
-</footer>
-
-<!-- PAY MODAL -->
-<div id="payModal" class="modal hidden">
-  <div class="modal-card">
-    <button class="modal-x" id="payClose">✕</button>
-    <h2>Kunin ang Full Version</h2>
-    <p class="price">₱149 <span>one-time · habambuhay na sayo</span></p>
-    <div class="qr-box">
-      <img src="gcash-qr.svg" alt="GCash QR (replace with merchant QR)" width="180" height="180">
-      <ol class="pay-steps">
-        <li>Scan ang GCash QR, magpadala ng <strong>₱149</strong>.</li>
-        <li>I-enter ang unlock code na matatanggap mo.</li>
-        <li>Download agad ang full version!</li>
-      </ol>
-    </div>
-    <div class="code-row">
-      <input id="codeInput" placeholder="Enter unlock code">
-      <button id="codeBtn" class="btn primary">Unlock</button>
-    </div>
-    <p class="code-msg" id="codeMsg"></p>
-    <div id="dlBox" class="dl-box hidden">
-      <a id="dlLink" class="btn primary big" href="#">⬇️ I-download ang FreelancerKitPH (full)</a>
-      <p class="hint">I-save agad — ang link na ito ay para sayo lang.</p>
-    </div>
-  </div>
-</div>
-
-<script src="app.js"></script>
+  </footer>
+  <script src="app.js"></script>
 </body>
 </html>
